@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 export default function Home() {
   return (
-    <div className='flex min-h-screen items-center justify-center px-4 font-sans dark:bg-black'>
+    <div className='flex min-h-screen items-center justify-center px-4 font-sans bg-zinc-100'>
       <div className='w-full max-w-4xl text-center'>
         <h1 className='text-3xl sm:text-4xl md:text-7xl font-bold'>
           Razed On Fastpitch
